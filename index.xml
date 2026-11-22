@@ -9,7 +9,7 @@
       <url>https://walse.cz/images/hans-hotter-wotan-walkure-1955.jpg</url>
       <link>https://walse.cz/images/hans-hotter-wotan-walkure-1955.jpg</link>
     </image>
-    <generator>Hugo -- 0.169.0</generator>
+    <generator>Hugo -- 0.170.1</generator>
     <language>cs</language>
     <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://walse.cz/index.xml" rel="self" type="application/rss+xml" />
@@ -272,9 +272,9 @@
     </item>
     <item>
       <title>Steve Reich 90</title>
-      <link>https://walse.cz/program/20261119-prague-sounds-reich/</link>
+      <link>https://walse.cz/opera/20261119-prague-sounds-reich/</link>
       <pubDate>Thu, 19 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/program/20261119-prague-sounds-reich/</guid>
+      <guid>https://walse.cz/opera/20261119-prague-sounds-reich/</guid>
       <description>Steve Reich: 
  Steve Reich 90&lt;br&gt;
  Rudolfinum.
@@ -291,9 +291,9 @@
     </item>
     <item>
       <title>Janáček Káťa Kabanová</title>
-      <link>https://walse.cz/program/20261113-nd-brno-janacek-kata-kabanova/</link>
+      <link>https://walse.cz/opera/20261113-nd-brno-janacek-kata-kabanova/</link>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/program/20261113-nd-brno-janacek-kata-kabanova/</guid>
+      <guid>https://walse.cz/opera/20261113-nd-brno-janacek-kata-kabanova/</guid>
       <description>Leoš Janáček: 
  Janáček Káťa Kabanová&lt;br&gt;
  ND Brno.
@@ -16267,6 +16267,18 @@ Richard Wagner: Tristan und Isolde - Isolde
 &lt;/td&gt;
 					&lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;https://osterfestspiele.at/&#34;&gt;Osterfestspiele Salzburg&lt;/a&gt;&lt;/td&gt;
 			&lt;/tr&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;images/bregenz.jpg&#34; height=&#34;50px&#34;/&gt; 
+&lt;/figure&gt;
+&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;https://bregenzerfestspiele.com/de&#34;&gt;Bregenzer Festspiele&lt;/a&gt;&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;images/black.png&#34; height=&#34;50px&#34;/&gt; 
+&lt;/figure&gt;
+&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;&#34;&gt;&lt;/a&gt;&lt;/td&gt;
+			&lt;/tr&gt;
 	&lt;/tbody&gt;
 &lt;/table&gt;
 &lt;table&gt;
@@ -16509,6 +16521,30 @@ Richard Wagner: Tristan und Isolde - Isolde
 &lt;table&gt;
 	&lt;thead&gt;
 			&lt;tr&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;Velká Británie&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;&lt;/th&gt;
+					&lt;th style=&#34;text-align: left&#34;&gt;&lt;/th&gt;
+			&lt;/tr&gt;
+	&lt;/thead&gt;
+	&lt;tbody&gt;
+			&lt;tr&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;images/glyndebourne.jpg&#34; height=&#34;50px&#34;/&gt; 
+&lt;/figure&gt;
+&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;https://www.glyndebourne.com/&#34;&gt;Glyndebourne&lt;/a&gt;&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;&lt;figure&gt;
+    &lt;img loading=&#34;lazy&#34; src=&#34;images/rbo.jpg&#34; height=&#34;50px&#34;/&gt; 
+&lt;/figure&gt;
+&lt;/td&gt;
+					&lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;https://www.rbo.org.uk/&#34;&gt;Royal Opera House&lt;/a&gt;&lt;/td&gt;
+			&lt;/tr&gt;
+	&lt;/tbody&gt;
+&lt;/table&gt;
+&lt;table&gt;
+	&lt;thead&gt;
+			&lt;tr&gt;
 					&lt;th style=&#34;text-align: left&#34;&gt;&lt;/th&gt;
 					&lt;th style=&#34;text-align: left&#34;&gt;&lt;/th&gt;
 					&lt;th style=&#34;text-align: left&#34;&gt;&lt;/th&gt;
@@ -16518,24 +16554,24 @@ Richard Wagner: Tristan und Isolde - Isolde
 	&lt;tbody&gt;
 			&lt;tr&gt;
 					&lt;td style=&#34;text-align: left&#34;&gt;&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;images/black.png&#34; height=&#34;50px&#34;/&gt; 
+    &lt;img loading=&#34;lazy&#34; src=&#34;images/black.jpg&#34; height=&#34;50px&#34;/&gt; 
 &lt;/figure&gt;
 &lt;/td&gt;
 					&lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;&#34;&gt;&lt;/a&gt;&lt;/td&gt;
 					&lt;td style=&#34;text-align: left&#34;&gt;&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;images/black.png&#34; height=&#34;50px&#34;/&gt; 
+    &lt;img loading=&#34;lazy&#34; src=&#34;images/black.jpg&#34; height=&#34;50px&#34;/&gt; 
 &lt;/figure&gt;
 &lt;/td&gt;
 					&lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;&#34;&gt;&lt;/a&gt;&lt;/td&gt;
 			&lt;/tr&gt;
 			&lt;tr&gt;
 					&lt;td style=&#34;text-align: left&#34;&gt;&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;images/black.png&#34; height=&#34;50px&#34;/&gt; 
+    &lt;img loading=&#34;lazy&#34; src=&#34;images/black.jpg&#34; height=&#34;50px&#34;/&gt; 
 &lt;/figure&gt;
 &lt;/td&gt;
 					&lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;&#34;&gt;&lt;/a&gt;&lt;/td&gt;
 					&lt;td style=&#34;text-align: left&#34;&gt;&lt;figure&gt;
-    &lt;img loading=&#34;lazy&#34; src=&#34;images/black.png&#34; height=&#34;50px&#34;/&gt; 
+    &lt;img loading=&#34;lazy&#34; src=&#34;images/black.jpg&#34; height=&#34;50px&#34;/&gt; 
 &lt;/figure&gt;
 &lt;/td&gt;
 					&lt;td style=&#34;text-align: left&#34;&gt;&lt;a href=&#34;&#34;&gt;&lt;/a&gt;&lt;/td&gt;
