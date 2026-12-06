@@ -11,8 +11,407 @@
     </image>
     <generator>Hugo -- 0.171.0</generator>
     <language>cs</language>
-    <lastBuildDate>Sun, 13 Dec 2026 00:00:00 +0000</lastBuildDate>
+    <lastBuildDate>Tue, 29 Jun 2027 00:00:00 +0000</lastBuildDate>
     <atom:link href="https://walse.cz/tags/index.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>Dresden</title>
+      <link>https://walse.cz/tags/dresden/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/dresden/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Opera</title>
+      <link>https://walse.cz/tags/opera/</link>
+      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/opera/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Rienzi</title>
+      <link>https://walse.cz/tags/rienzi/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/rienzi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Semperoper</title>
+      <link>https://walse.cz/tags/semperoper/</link>
+      <pubDate>Sun, 29 Jan 2017 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/semperoper/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wagner</title>
+      <link>https://walse.cz/tags/wagner/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/wagner/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ensemble Modern</title>
+      <link>https://walse.cz/tags/ensemble-modern/</link>
+      <pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/ensemble-modern/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Koncert</title>
+      <link>https://walse.cz/tags/koncert/</link>
+      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/koncert/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Poppe</title>
+      <link>https://walse.cz/tags/poppe/</link>
+      <pubDate>Wed, 28 Aug 2024 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/poppe/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Pražské Jaro</title>
+      <link>https://walse.cz/tags/pra%C5%BEsk%C3%A9-jaro/</link>
+      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/pra%C5%BEsk%C3%A9-jaro/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Soudobá Hudba</title>
+      <link>https://walse.cz/tags/soudob%C3%A1-hudba/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/soudob%C3%A1-hudba/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Devieilhe</title>
+      <link>https://walse.cz/tags/devieilhe/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/devieilhe/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Masterclass</title>
+      <link>https://walse.cz/tags/masterclass/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/masterclass/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Berlín</title>
+      <link>https://walse.cz/tags/berl%C3%ADn/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/berl%C3%ADn/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>La Forza Del Destino</title>
+      <link>https://walse.cz/tags/la-forza-del-destino/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/la-forza-del-destino/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Staatsoper</title>
+      <link>https://walse.cz/tags/staatsoper/</link>
+      <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/staatsoper/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Verdi</title>
+      <link>https://walse.cz/tags/verdi/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/verdi/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Humperdinck</title>
+      <link>https://walse.cz/tags/humperdinck/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/humperdinck/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Königskinder</title>
+      <link>https://walse.cz/tags/k%C3%B6nigskinder/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/k%C3%B6nigskinder/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Thielemann</title>
+      <link>https://walse.cz/tags/thielemann/</link>
+      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/thielemann/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Ariadne Auf Naxos</title>
+      <link>https://walse.cz/tags/ariadne-auf-naxos/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/ariadne-auf-naxos/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Strauss</title>
+      <link>https://walse.cz/tags/strauss/</link>
+      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/strauss/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bizet</title>
+      <link>https://walse.cz/tags/bizet/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/bizet/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Les Pêcheurs De Perles</title>
+      <link>https://walse.cz/tags/les-p%C3%AAcheurs-de-perles/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/les-p%C3%AAcheurs-de-perles/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Wenders</title>
+      <link>https://walse.cz/tags/wenders/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/wenders/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bellini</title>
+      <link>https://walse.cz/tags/bellini/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/bellini/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Norma</title>
+      <link>https://walse.cz/tags/norma/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/norma/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Brahms</title>
+      <link>https://walse.cz/tags/brahms/</link>
+      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/brahms/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Haydn</title>
+      <link>https://walse.cz/tags/haydn/</link>
+      <pubDate>Fri, 18 Oct 1996 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/haydn/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Komorní</title>
+      <link>https://walse.cz/tags/komorn%C3%AD/</link>
+      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/komorn%C3%AD/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Martinů</title>
+      <link>https://walse.cz/tags/martin%C5%AF/</link>
+      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/martin%C5%AF/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Berliner Philharmoniker</title>
+      <link>https://walse.cz/tags/berliner-philharmoniker/</link>
+      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/berliner-philharmoniker/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Die Walküre</title>
+      <link>https://walse.cz/tags/die-walk%C3%BCre/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/die-walk%C3%BCre/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Petrenko</title>
+      <link>https://walse.cz/tags/petrenko/</link>
+      <pubDate>Sat, 14 Sep 2024 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/petrenko/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>The Greek Passion</title>
+      <link>https://walse.cz/tags/the-greek-passion/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/the-greek-passion/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Bach</title>
+      <link>https://walse.cz/tags/bach/</link>
+      <pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/bach/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Deutsche Oper</title>
+      <link>https://walse.cz/tags/deutsche-oper/</link>
+      <pubDate>Sun, 25 Feb 2024 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/deutsche-oper/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Matthäus-Passion</title>
+      <link>https://walse.cz/tags/matth%C3%A4us-passion/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/matth%C3%A4us-passion/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Minkowski</title>
+      <link>https://walse.cz/tags/minkowski/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/minkowski/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Grigorian</title>
+      <link>https://walse.cz/tags/grigorian/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/grigorian/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Manon Lescaut</title>
+      <link>https://walse.cz/tags/manon-lescaut/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/manon-lescaut/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Puccini</title>
+      <link>https://walse.cz/tags/puccini/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/puccini/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tannhäuser</title>
+      <link>https://walse.cz/tags/tannh%C3%A4user/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/tannh%C3%A4user/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Beethoven</title>
+      <link>https://walse.cz/tags/beethoven/</link>
+      <pubDate>Fri, 07 Apr 2023 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/beethoven/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Gerstein</title>
+      <link>https://walse.cz/tags/gerstein/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/gerstein/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Tristan Und Isolde</title>
+      <link>https://walse.cz/tags/tristan-und-isolde/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/tristan-und-isolde/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Čajkovskij</title>
+      <link>https://walse.cz/tags/%C4%8Dajkovskij/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/%C4%8Dajkovskij/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Popelka</title>
+      <link>https://walse.cz/tags/popelka/</link>
+      <pubDate>Fri, 22 Aug 2025 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/popelka/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Prokofjev</title>
+      <link>https://walse.cz/tags/prokofjev/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/prokofjev/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Stravinskij</title>
+      <link>https://walse.cz/tags/stravinskij/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/stravinskij/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Dvořák</title>
+      <link>https://walse.cz/tags/dvo%C5%99%C3%A1k/</link>
+      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/dvo%C5%99%C3%A1k/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Kurtág</title>
+      <link>https://walse.cz/tags/kurt%C3%A1g/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/kurt%C3%A1g/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Komische Oper</title>
+      <link>https://walse.cz/tags/komische-oper/</link>
+      <pubDate>Fri, 27 Mar 2026 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/komische-oper/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Król Roger</title>
+      <link>https://walse.cz/tags/kr%C3%B3l-roger/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/kr%C3%B3l-roger/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Szymanowski</title>
+      <link>https://walse.cz/tags/szymanowski/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/szymanowski/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Die Tote Stadt</title>
+      <link>https://walse.cz/tags/die-tote-stadt/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/die-tote-stadt/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Korngold</title>
+      <link>https://walse.cz/tags/korngold/</link>
+      <pubDate>Thu, 24 Feb 1994 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/korngold/</guid>
+      <description></description>
+    </item>
+    <item>
+      <title>Die Liebe Zu Den Drei Orangen</title>
+      <link>https://walse.cz/tags/die-liebe-zu-den-drei-orangen/</link>
+      <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
+      <guid>https://walse.cz/tags/die-liebe-zu-den-drei-orangen/</guid>
+      <description></description>
+    </item>
     <item>
       <title>Debussy</title>
       <link>https://walse.cz/tags/debussy/</link>
@@ -25,20 +424,6 @@
       <link>https://walse.cz/tags/franck/</link>
       <pubDate>Mon, 01 Jan 0001 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/franck/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Komorní</title>
-      <link>https://walse.cz/tags/komorn%C3%AD/</link>
-      <pubDate>Wed, 20 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/komorn%C3%AD/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Koncert</title>
-      <link>https://walse.cz/tags/koncert/</link>
-      <pubDate>Thu, 05 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/koncert/</guid>
       <description></description>
     </item>
     <item>
@@ -60,13 +445,6 @@
       <link>https://walse.cz/tags/mascani/</link>
       <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/mascani/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Opera</title>
-      <link>https://walse.cz/tags/opera/</link>
-      <pubDate>Fri, 04 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/opera/</guid>
       <description></description>
     </item>
     <item>
@@ -112,13 +490,6 @@
       <description></description>
     </item>
     <item>
-      <title>Strauss</title>
-      <link>https://walse.cz/tags/strauss/</link>
-      <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/strauss/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Wiener Staatsoper</title>
       <link>https://walse.cz/tags/wiener-staatsoper/</link>
       <pubDate>Tue, 01 Dec 2026 00:00:00 +0000</pubDate>
@@ -144,13 +515,6 @@
       <link>https://walse.cz/tags/hry-o-marii/</link>
       <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/hry-o-marii/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Martinů</title>
-      <link>https://walse.cz/tags/martin%C5%AF/</link>
-      <pubDate>Fri, 13 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/martin%C5%AF/</guid>
       <description></description>
     </item>
     <item>
@@ -189,13 +553,6 @@
       <description></description>
     </item>
     <item>
-      <title>Ariadne Auf Naxos</title>
-      <link>https://walse.cz/tags/ariadne-auf-naxos/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/ariadne-auf-naxos/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Bartók</title>
       <link>https://walse.cz/tags/bart%C3%B3k/</link>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
@@ -221,13 +578,6 @@
       <link>https://walse.cz/tags/boito/</link>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/boito/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Čajkovskij</title>
-      <link>https://walse.cz/tags/%C4%8Dajkovskij/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/%C4%8Dajkovskij/</guid>
       <description></description>
     </item>
     <item>
@@ -301,24 +651,10 @@
       <description></description>
     </item>
     <item>
-      <title>Die Walküre</title>
-      <link>https://walse.cz/tags/die-walk%C3%BCre/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/die-walk%C3%BCre/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Don Carlo</title>
       <link>https://walse.cz/tags/don-carlo/</link>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/don-carlo/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Dvořák</title>
-      <link>https://walse.cz/tags/dvo%C5%99%C3%A1k/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/dvo%C5%99%C3%A1k/</guid>
       <description></description>
     </item>
     <item>
@@ -595,24 +931,10 @@
       <description></description>
     </item>
     <item>
-      <title>Puccini</title>
-      <link>https://walse.cz/tags/puccini/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/puccini/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Purcell</title>
       <link>https://walse.cz/tags/purcell/</link>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/purcell/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Rienzi</title>
-      <link>https://walse.cz/tags/rienzi/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/rienzi/</guid>
       <description></description>
     </item>
     <item>
@@ -686,24 +1008,10 @@
       <description></description>
     </item>
     <item>
-      <title>Tannhäuser</title>
-      <link>https://walse.cz/tags/tannh%C3%A4user/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/tannh%C3%A4user/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Tosca</title>
       <link>https://walse.cz/tags/tosca/</link>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/tosca/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Tristan Und Isolde</title>
-      <link>https://walse.cz/tags/tristan-und-isolde/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/tristan-und-isolde/</guid>
       <description></description>
     </item>
     <item>
@@ -714,24 +1022,10 @@
       <description></description>
     </item>
     <item>
-      <title>Verdi</title>
-      <link>https://walse.cz/tags/verdi/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/verdi/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Výlety Páně Broučkovy</title>
       <link>https://walse.cz/tags/v%C3%BDlety-p%C3%A1n%C4%9B-brou%C4%8Dkovy/</link>
       <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/v%C3%BDlety-p%C3%A1n%C4%9B-brou%C4%8Dkovy/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Wagner</title>
-      <link>https://walse.cz/tags/wagner/</link>
-      <pubDate>Sun, 08 Nov 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/wagner/</guid>
       <description></description>
     </item>
     <item>
@@ -770,13 +1064,6 @@
       <description></description>
     </item>
     <item>
-      <title>Thielemann</title>
-      <link>https://walse.cz/tags/thielemann/</link>
-      <pubDate>Tue, 20 Oct 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/thielemann/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Altinoglu</title>
       <link>https://walse.cz/tags/altinoglu/</link>
       <pubDate>Mon, 12 Oct 2026 00:00:00 +0000</pubDate>
@@ -812,13 +1099,6 @@
       <description></description>
     </item>
     <item>
-      <title>Berliner Philharmoniker</title>
-      <link>https://walse.cz/tags/berliner-philharmoniker/</link>
-      <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/berliner-philharmoniker/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Dean</title>
       <link>https://walse.cz/tags/dean/</link>
       <pubDate>Thu, 10 Sep 2026 00:00:00 +0000</pubDate>
@@ -851,13 +1131,6 @@
       <link>https://walse.cz/tags/stockhausen/</link>
       <pubDate>Tue, 08 Sep 2026 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/stockhausen/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Brahms</title>
-      <link>https://walse.cz/tags/brahms/</link>
-      <pubDate>Mon, 07 Sep 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/brahms/</guid>
       <description></description>
     </item>
     <item>
@@ -938,20 +1211,6 @@
       <description></description>
     </item>
     <item>
-      <title>Pražské Jaro</title>
-      <link>https://walse.cz/tags/pra%C5%BEsk%C3%A9-jaro/</link>
-      <pubDate>Tue, 02 Jun 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/pra%C5%BEsk%C3%A9-jaro/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Ensemble Modern</title>
-      <link>https://walse.cz/tags/ensemble-modern/</link>
-      <pubDate>Sat, 30 May 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/ensemble-modern/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Quartet</title>
       <link>https://walse.cz/tags/quartet/</link>
       <pubDate>Sun, 24 May 2026 00:00:00 +0000</pubDate>
@@ -994,13 +1253,6 @@
       <description></description>
     </item>
     <item>
-      <title>Bach</title>
-      <link>https://walse.cz/tags/bach/</link>
-      <pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/bach/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Johannes-Passion</title>
       <link>https://walse.cz/tags/johannes-passion/</link>
       <pubDate>Mon, 30 Mar 2026 00:00:00 +0000</pubDate>
@@ -1033,20 +1285,6 @@
       <link>https://walse.cz/tags/rosenkavalier/</link>
       <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/rosenkavalier/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Staatsoper</title>
-      <link>https://walse.cz/tags/staatsoper/</link>
-      <pubDate>Sat, 28 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/staatsoper/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Komische Oper</title>
-      <link>https://walse.cz/tags/komische-oper/</link>
-      <pubDate>Fri, 27 Mar 2026 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/komische-oper/</guid>
       <description></description>
     </item>
     <item>
@@ -1267,13 +1505,6 @@
       <description></description>
     </item>
     <item>
-      <title>Popelka</title>
-      <link>https://walse.cz/tags/popelka/</link>
-      <pubDate>Fri, 22 Aug 2025 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/popelka/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Royal Opera</title>
       <link>https://walse.cz/tags/royal-opera/</link>
       <pubDate>Sun, 22 Jun 2025 00:00:00 +0000</pubDate>
@@ -1449,13 +1680,6 @@
       <description></description>
     </item>
     <item>
-      <title>Petrenko</title>
-      <link>https://walse.cz/tags/petrenko/</link>
-      <pubDate>Sat, 14 Sep 2024 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/petrenko/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Mehta</title>
       <link>https://walse.cz/tags/mehta/</link>
       <pubDate>Fri, 13 Sep 2024 00:00:00 +0000</pubDate>
@@ -1491,13 +1715,6 @@
       <description></description>
     </item>
     <item>
-      <title>Poppe</title>
-      <link>https://walse.cz/tags/poppe/</link>
-      <pubDate>Wed, 28 Aug 2024 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/poppe/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Staatskapelle Berlin</title>
       <link>https://walse.cz/tags/staatskapelle-berlin/</link>
       <pubDate>Tue, 18 Jun 2024 00:00:00 +0000</pubDate>
@@ -1530,13 +1747,6 @@
       <link>https://walse.cz/tags/figaro/</link>
       <pubDate>Tue, 27 Feb 2024 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/figaro/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Deutsche Oper</title>
-      <link>https://walse.cz/tags/deutsche-oper/</link>
-      <pubDate>Sun, 25 Feb 2024 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/deutsche-oper/</guid>
       <description></description>
     </item>
     <item>
@@ -1579,13 +1789,6 @@
       <link>https://walse.cz/tags/harding/</link>
       <pubDate>Thu, 20 Apr 2023 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/harding/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Beethoven</title>
-      <link>https://walse.cz/tags/beethoven/</link>
-      <pubDate>Fri, 07 Apr 2023 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/beethoven/</guid>
       <description></description>
     </item>
     <item>
@@ -1810,13 +2013,6 @@
       <link>https://walse.cz/tags/nd-/</link>
       <pubDate>Tue, 17 Oct 2017 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/nd-/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Semperoper</title>
-      <link>https://walse.cz/tags/semperoper/</link>
-      <pubDate>Sun, 29 Jan 2017 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/semperoper/</guid>
       <description></description>
     </item>
     <item>
@@ -2163,13 +2359,6 @@
       <description></description>
     </item>
     <item>
-      <title>Haydn</title>
-      <link>https://walse.cz/tags/haydn/</link>
-      <pubDate>Fri, 18 Oct 1996 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/haydn/</guid>
-      <description></description>
-    </item>
-    <item>
       <title>Zukerman</title>
       <link>https://walse.cz/tags/zukerman/</link>
       <pubDate>Fri, 18 Oct 1996 00:00:00 +0000</pubDate>
@@ -2293,13 +2482,6 @@
       <link>https://walse.cz/tags/tilson-thomas/</link>
       <pubDate>Fri, 08 Apr 1994 00:00:00 +0000</pubDate>
       <guid>https://walse.cz/tags/tilson-thomas/</guid>
-      <description></description>
-    </item>
-    <item>
-      <title>Korngold</title>
-      <link>https://walse.cz/tags/korngold/</link>
-      <pubDate>Thu, 24 Feb 1994 00:00:00 +0000</pubDate>
-      <guid>https://walse.cz/tags/korngold/</guid>
       <description></description>
     </item>
     <item>
